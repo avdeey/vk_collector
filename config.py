@@ -1,0 +1,9 @@
+VK_SERVICE_TOKEN = 'cf089556cf089556cf089556b0cc3768eaccf08cf089556a6d99bd435a2f7e7d690766a'
+
+VK_API_VERSION = '5.131'
+VK_API_BASE_URL = 'https://api.vk.com/method/'
+
+REQUEST_DELAY = 0.34          
+LIKE_WEIGHT = 1               
+COMMENT_WEIGHT = 2           
+DEFAULT_POSTS_COUNT = 30  
